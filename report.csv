@@ -1,0 +1,10 @@
+type,ip,details
+brute_force,203.0.113.50,5 failed logins
+odd_hour,203.0.113.50,admin fail at 2026-12-28 02:03:10
+odd_hour,203.0.113.50,admin fail at 2026-12-28 02:03:15
+odd_hour,203.0.113.50,admin fail at 2026-12-28 02:03:20
+odd_hour,203.0.113.50,admin fail at 2026-12-28 02:03:25
+odd_hour,203.0.113.50,admin fail at 2026-12-28 02:03:30
+odd_hour,203.0.113.50,admin success at 2026-12-28 02:03:41
+odd_hour,198.51.100.23,root fail at 2026-12-28 23:47:51
+odd_hour,198.51.100.23,root fail at 2026-12-28 23:47:58
